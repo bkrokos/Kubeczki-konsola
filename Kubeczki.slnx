@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Kubeczki/Kubeczki.vcxproj" Id="cb6f3229-d129-4a6d-bef9-118139310bc9" />
+</Solution>
